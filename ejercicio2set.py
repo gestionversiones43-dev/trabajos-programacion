@@ -1,0 +1,5 @@
+estudiantes = set()
+estudiantes.add("Carlos")
+estudiantes.add("Ana")
+estudiantes.discard("Pedro")
+print(estudiantes)
